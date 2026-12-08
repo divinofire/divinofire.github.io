@@ -138,3 +138,8 @@
   .share-menu { right: auto; left: 0; }
   .post-byline .share-menu { left: auto; right: 0; }
 }
+
+/* Two pictures side by side (e.g. phone screenshots): write them on one line, then {: .pair} on the next */
+.prose p.pair { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; }
+.prose p.pair img { margin: 30px 0 0; max-width: calc(50% - 10px); max-height: 520px; background: none; box-shadow: none; border-radius: 0; }
+.prose p.pair > em { flex-basis: 100%; display: block; text-align: center; font-size: 14.5px; line-height: 1.5; color: var(--muted); margin: 0 auto 32px; max-width: 600px; }

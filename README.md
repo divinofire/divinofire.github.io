@@ -23,6 +23,8 @@ Change it to `true` to show them.
 4. Commit and push. The post appears on `/posts/`, in the "Latest writing" strip on the homepage and in the RSS feed.
 
 YouTube videos go in with `{% include youtube.html id="VIDEO_ID" title="..." %}`.
+To show two pictures side by side (for example two phone screenshots), put both on one line, the
+*italic caption* on the next line, and `{: .pair}` on the line after that.
 If the site stops updating after a push, the post's top section (between the `---` lines) usually has a typo;
 GitHub shows the error under the repository's Actions tab.
 
