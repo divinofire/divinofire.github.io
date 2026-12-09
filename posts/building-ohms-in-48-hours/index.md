@@ -2,7 +2,7 @@
 layout: post
 title: "From Idea to Demo in 48 Hours: How We Built OHMS"
 date: 2026-12-07
-description: "How my team designed, coded, 3D-printed and demoed a battery-powered office door sign that keeps itself up to date, in about 48 hours, for the Ashesi Dean of Engineering's Design Challenge 2026."
+description: "How our team designed, coded, 3D-printed and demoed a battery-powered office door sign that keeps itself up to date, in about 48 hours, for the Ashesi Dean of Engineering's Design Challenge 2026."
 cover: cover.jpg
 cover_alt: "Render of the yellow OHMS sign on a wall, with the Busy LED lit"
 show_cover: false
