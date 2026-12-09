@@ -243,6 +243,8 @@ Every item below cost us time once. Use it as a checklist.
 | app screenshots            | Framed phone and desktop captures of the web app    |
 | OHMS slides                | Demo presentation (Google Slides)                   |
 
+These files are not public yet. If you would like any of them, [get in touch](/#contact).
+
 ## Closing
 
 OHMS went from a one-page brief to a working, battery-powered door sign in about 48 hours, and it is now in the endurance test that will help decide the winner. The phases, pin map, API and print settings above are free for any team to reuse on their own build.

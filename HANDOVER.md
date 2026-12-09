@@ -37,6 +37,8 @@ Divine Enow's personal website, **https://enowdivine.com**.
 - Posts:
   - `posts/fingerprint-payment-system/`: building the fingerprint payment system.
   - `posts/every-engineering-course/`: "I've Taken 100+ Engineering Courses". It links the YouTube channel https://www.youtube.com/@RelaxedTutor.
+  - `posts/ten-sessions-of-mentorship/`: "What I Learned from 10 Sessions of Mentorship" (GMI, mentor Abayomi), with the GMI certificate. Tag: Career.
+  - `posts/building-ohms-in-48-hours/`: "From Idea to Demo in 48 Hours: How We Built OHMS" (Ashesi Dean of Engineering's Design Challenge 2026). Its project files are not public; the post invites readers to get in touch for them.
 - Shop:
   - `shop/fingerprint-payment-system/`: the project files, sold on Selar. It's presented as a demo project the owner built, not as a university project.
 - ASPIRE research assistantship content was removed (Nov 2026).
@@ -46,6 +48,7 @@ Divine Enow's personal website, **https://enowdivine.com**.
 1. Connected the custom domain `enowdivine.com`.
 2. Removed the ASPIRE content and updated the photo badge.
 3. Added the posts section and the first two posts.
+   (Dec 2026) Added the mentorship and OHMS posts, and a `{: .pair}` style for two pictures side by side (see README).
 4. Added the Shop section with prices hidden.
 5. Added pictures to the 8 research and project cards.
 6. Compressed images and added lazy-loading.
