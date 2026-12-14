@@ -26,6 +26,8 @@ The challenge was set by the Dean of Engineering at Ashesi University, [Nathan A
 
 Judging continues after the demo, and the winner has not been announced. Every team’s device was powered on and left in an office, and will be checked every day until the last one runs out of power. This endurance test counts toward the result and shows which devices are the most energy efficient.
 
+**Update:** OHMS came second. [See the end of this post](#update-we-came-second).
+
 **What we built:** an ESP32 board in a 3D-printed yellow PLA case (160 × 70 × 35 mm) with four LEDs (Busy, Lunch, Available, Out), a front status button and buzzer that let a visitor hear the status, a side mode button for the professor, and 3 AA batteries as the only power. A Google Apps Script web app decides the status from a tap in the app, time blocks in its schedule, or Google and Outlook calendar events. The app is a web page with nothing to install, light and dark themes, and a demo mode with a simulated sign.
 
 This guide records the method step by step, so another team can reuse it, including the mistakes and the fixes.
