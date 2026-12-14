@@ -252,3 +252,9 @@ OHMS went from a one-page brief to a working, battery-powered door sign in about
 ![Group photo of the challenge participants in a classroom](challenge-participants.jpg)
 *Participants of the Ashesi Dean of Engineering’s Design Challenge
 2026.*
+
+## Update: we came second
+
+*14 December 2026*
+
+OHMS won second place in the Ashesi Dean of Engineering's Design Challenge 2026. In the endurance test, ours was one of the last two devices still running.
